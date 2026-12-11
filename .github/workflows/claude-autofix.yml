@@ -145,7 +145,7 @@ jobs:
           cache-dependency-path: ./pnpm-lock.yaml
           cache: 'pnpm'
 
-      - uses: anthropics/claude-code-action@d75b94d5ad426cb8546e6628b6f5f19b84e5cce1 # v1
+      - uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1
         env:
           # Lets Claude read the failing job's logs with `gh run view`. This is
           # the read path only; the push above goes through the action's own
